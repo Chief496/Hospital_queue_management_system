@@ -1,0 +1,1 @@
+from app import init_db\ninit_db()\nprint("Database initialized.")\n

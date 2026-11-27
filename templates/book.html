@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<h1>Book an appointment</h1><form class="panel form" method="post">
+<label>Full name<input name="full_name" required maxlength="100"></label><label>Phone number<input name="phone" required placeholder="+233..." maxlength="30"></label>
+<label>Date<input type="date" name="appointment_date" min="{{today}}" required></label><label>Time<input type="time" name="appointment_time" required></label>
+<label>Reason for visit<textarea name="reason" required maxlength="300"></textarea></label><button>Book appointment</button></form>{% endblock %}
